@@ -26,8 +26,8 @@ Everything here uses only the Python standard library, so there's nothing to ins
 ## Running a project
 
 ```bash
-git clone https://github.com/adityaitha/100-days-of-python.git
-cd 100-days-of-python/snake-game
+git clone https://github.com/adityaitha/Python-Projects.git
+cd Python-Projects/snake-game
 python main.py
 ```
 
