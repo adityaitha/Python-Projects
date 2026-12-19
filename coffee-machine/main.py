@@ -32,10 +32,10 @@ resources = {
 profit = 0
 def is_resource_sufficient(order_ingredient):
     for item in order_ingredient:
-        if order_ingredient[item] >= resources[item]:
+        if order_ingredient[item] > resources[item]:
             print(f"Sorry there is not enough {item}.")
             return False
-        return True
+    return True
 
 def process_coins():
     print("Please insert coins.")

@@ -11,7 +11,6 @@ lives = 6
 print(logo)
 
 chosen_word = random.choice(word_list)
-print(chosen_word)
 
 placeholder = ""
 word_length = len(chosen_word)
